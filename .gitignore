@@ -1,0 +1,30 @@
+# ================================
+# Build output (NetBeans / Ant)
+# ================================
+LaundryPro/build/
+LaundryPro/dist/
+
+# ================================
+# Konfigurasi lokal NetBeans (path/mesin masing-masing developer)
+# ================================
+LaundryPro/nbproject/private/
+
+# ================================
+# Compiled class files (jaga-jaga kalau ada di luar build/)
+# ================================
+*.class
+
+# ================================
+# OS / editor junk
+# ================================
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# ================================
+# Library eksternal (tidak disertakan di repo, lihat README untuk cara download)
+# ================================
+lib/
+*.jar
